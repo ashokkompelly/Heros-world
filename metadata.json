@@ -1,0 +1,6 @@
+{
+  "name": "Avengers Intelligence Ledger",
+  "description": "An immersive, theme-driven interactive intelligence ledger for Earth's Mightiest Heroes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
